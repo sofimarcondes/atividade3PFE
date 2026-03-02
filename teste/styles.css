@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #fcffce, #ffc6d5);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+h3 {
+    margin-bottom: 15px;
+    color: #ffaebe;
+}
+
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #fdffbd;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #ffaebe;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Hover do botão */
+button:hover {
+    background-color: #ff7e98;
+}
+
+/* Área do resultado */
+#ticket-resultado {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f4f6fb;
+    border-radius: 8px;
+    border-left: 5px solid #ffaebe;
+}
+
+/* Destaque do prazo */
+mark {
+    background-color: #fdffbd;
+    padding: 3px 6px;
+    border-radius: 4px;
+}

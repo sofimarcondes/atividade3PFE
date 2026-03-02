@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador de Ticket</title>
+</head>
+<link rel="stylesheet" href="styles.css">
+<body>
+
+    <main>
+        <section>
+            <label>Nome completo:</label>
+            <input type="text" id="input-nome" placeholder="Digite seu nome">
+
+            <br><br>
+
+            <label>Nível de urgência:</label>
+            <select id="select-urgencia">
+                <option value="2">Alta (2 dias)</option>
+                <option value="7" selected>Média (7 dias)</option>
+                <option value="10">Baixa (10 dias)</option>
+            </select>
+
+            <br><br>
+
+            <button onclick="gerarTicket()">Gerar Ticket</button>
+        </section>
+
+        <section id="ticket-resultado" style="display: none; margin-top: 20px;">
+            <h3>Ticket Gerado</h3>
+            <p>Cliente: <strong id="out-nome"></strong></p>
+            <p>Data de Abertura: <time id="out-data"></time></p>
+            <p>Prazo de Resposta: <mark id="out-prazo"></mark></p>
+        </section>
+    </main>
+
+    <script src="scripts.js"></script>
+
+</body>
+</html>
